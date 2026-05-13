@@ -26,20 +26,3 @@ int main()
     {
         char ch = message[i];
 
-        // convert lowercase to uppercase
-        if (ch >= 'a' && ch <= 'z')
-            ch = ch - 32;
-
-        if (ch >= 'A' && ch <= 'Z')
-        {
-            for (int j = 0; j < 26; j++)
-            {
-                if (letters[j] == ch)
-                {
-                    cout << ch << ": " << codes[j] << endl;
-                    fullMorse = fullMorse + codes[j] + "   ";
-                }
-            }
-        }
-    }
-return 0;}

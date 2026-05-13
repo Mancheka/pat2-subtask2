@@ -41,7 +41,8 @@ int main()
             }
         }
     }
-
-    {
-        char ch = message[i];
+         cout << endl;
+    cout << "Full Morse Code: ";
+    cout << fullMorse << endl;
+return 0;}
 

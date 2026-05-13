@@ -15,5 +15,31 @@ int main()
         "-.-",".-..","--","-.","---",".--.","--.-",".-.","...","-",
         "..-","...-",".--","-..-","-.--","--.."
     };
+    string message, fullMorse = "";
 
+    cout << "Enter a message in English (A-Z characters only): ";
+    getline(cin, message);
+
+    cout << endl;
+
+    for (int i = 0; message[i] != '\0'; i++)
+    {
+        char ch = message[i];
+
+        // convert lowercase to uppercase
+        if (ch >= 'a' && ch <= 'z')
+            ch = ch - 32;
+
+        if (ch >= 'A' && ch <= 'Z')
+        {
+            for (int j = 0; j < 26; j++)
+            {
+                if (letters[j] == ch)
+                {
+                    cout << ch << ": " << codes[j] << endl;
+                    fullMorse = fullMorse + codes[j] + "   ";
+                }
+            }
+        }
+    }
 return 0;}

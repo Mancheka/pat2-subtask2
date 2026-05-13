@@ -23,6 +23,25 @@ int main()
     cout << endl;
 
     for (int i = 0; message[i] != '\0'; i++)
+     {
+        char ch = message[i];
+
+        if (ch >= 'a' && ch <= 'z')
+            ch = ch - 32;
+
+        if (ch >= 'A' && ch <= 'Z')
+        {
+            for (int j = 0; j < 26; j++)
+            {
+                if (letters[j] == ch)
+                {
+                    cout << ch << ": " << codes[j] << endl;
+                    fullMorse = fullMorse + codes[j] + "   ";
+                }
+            }
+        }
+    }
+
     {
         char ch = message[i];
 
